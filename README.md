@@ -1,43 +1,43 @@
 # Expense and Budget Visualizer
 
-Proyek ini merupakan submission tugas akhir untuk program CodingCamp Software Engineering 5-Day Course (SEFC) periode Juli 2026 yang diserahkan melalui platform Paperform menggunakan validasi AWS Kiro Builder ID. Aplikasi mencatat pengeluaran harian dan memvisualisasikan data anggaran bulanan secara interaktif menggunakan perpaduan HTML5, CSS Vanilla, dan JavaScript modern.
+Sebenarnya, proyek ini saya buat sebagai submission tugas akhir untuk program CodingCamp Software Engineering 5-Day Course (SEFC) periode Juli 2026 yang diserahkan melalui platform Paperform menggunakan validasi AWS Kiro Builder ID. Aplikasi sederhana ini mencatat pengeluaran harian dan memvisualisasikan data anggaran bulanan secara interaktif lewat perpaduan HTML5 standar, CSS Vanilla, dan JavaScript modern.
 
-Saya membangun program ini untuk membantu siapa saja yang ingin melacak ke mana perginya uang mereka tanpa harus berurusan dengan antarmuka yang membingungkan.
-
----
-
-## Fitur Utama Aplikasi
-
-Berikut beberapa fitur unggulan yang sudah berjalan penuh di dalam aplikasi ini:
-
-* **Dasbor Tata Letak Terpisah:** Layout Split Layout Dashboard yang membagi area kerja menjadi dua bagian utama pada tampilan desktop, di mana form input anggaran berada di sisi kiri, sedangkan visualisasi grafik dan daftar transaksi diposisikan rata tengah sempurna di sisi kanan.
-* **Persistensi Data Lokal:** Menggunakan Browser Local Storage API client-side tanpa server backend untuk menyimpan data anggaran dan transaksi secara aman.
-* **Kolom Finansial Rata Tengah Sempurna:** Grid layout desktop untuk perataan nominal, badge, dan tombol secara presisi agar tampilan tetap rapi dan konsisten.
-* **Visualisasi Grafik Chart.js:** Grafik lingkaran interaktif menampilkan pembagian persentase kategori pengeluaran secara visual. Porsi tiap kategori diperbarui secara real-time setiap kali ada transaksi baru atau penghapusan data.
-* **Pencarian Real-time:** Pengguna dapat mencari nama transaksi secara instan lewat kolom pencarian di atas histori pengeluaran tanpa perlu memuat ulang halaman browser.
-* **Ekspor Data ke CSV:** Tombol ekspor memungkinkan pengguna mengunduh seluruh catatan pengeluaran ke dalam format file spreadsheet untuk diolah lebih lanjut.
+Alasan saya membangun program ini sederhana: saya ingin membantu siapa saja—termasuk diri saya sendiri—yang ingin melacak aliran uang bulanan mereka tanpa harus pusing dengan antarmuka yang membingungkan.
 
 ---
 
-## Struktur Kode Proyek
+## Apa Saja yang Bisa Dilakukan Aplikasi Ini?
 
-Struktur folder aplikasi ini sangat sederhana dan mengikuti standar clean code:
+Saya mencoba fokus pada beberapa fitur inti yang berjalan dengan baik di sini:
 
-* **index.html:** Berisi markup dasar halaman mulai dari bagian navigasi atas, form input pengeluaran, kanvas diagram grafik, hingga bagian kaki halaman.
-* **css/style.css:** Menyimpan seluruh variabel warna tema terang/gelap, layout kisi grid responsif desktop/mobile, serta animasi mikro-interaksi tombol.
-* **js/app.js:** Mengelola semua logika aplikasi seperti validasi input, kalkulasi persentase anggaran, pemfilteran pencarian, penanganan penyimpanan lokal browser, dan pembaruan grafik secara dinamis.
-
-Catatan Kepatuhan Arsitektur: Kepatuhan penuh pada batasan TC-1 dan TC-2 dengan membatasi struktur file hanya 1 file CSS di folder css/ dan 1 file JavaScript di folder js/ tanpa framework eksternal.
+* **Tata Letak Terpisah (Split Layout Dashboard):** Desainnya membagi layar desktop menjadi dua kolom utama. Form input anggaran diletakkan di sisi kiri agar mudah dijangkau, sementara visualisasi grafik dan daftar transaksi diposisikan rata tengah sempurna di sisi kanan.
+* **Penyimpanan Lokal yang Mandiri:** Semua data disimpan langsung di browser lewat Browser Local Storage API. Jadi, tidak butuh server backend sama sekali, dan data transaksi tetap aman di perangkat masing-masing.
+* **Kolom Finansial yang Rapi:** Saya memanfaatkan grid layout pada desktop agar nominal angka, badge kategori, dan tombol aksi teratur dengan presisi di tengah.
+* **Visualisasi Interaktif dengan Chart.js:** Ada grafik lingkaran (pie chart) yang memperlihatkan ke mana saja uang mengalir berdasarkan persentase kategori. Menariknya, porsi grafik ini akan langsung menyesuaikan secara real-time setiap kali ada transaksi baru yang masuk atau saat ada riwayat yang dihapus.
+* **Pencarian Instan:** Kadang kita lupa pernah mencatat apa. Makanya, ada fitur pencarian langsung di atas histori pengeluaran yang memfilter data seketika tanpa perlu me-refresh halaman browser.
+* **Ekspor ke CSV:** Jika ingin mengolah data lebih lanjut di aplikasi spreadsheet seperti Excel, ada tombol khusus untuk mengunduh seluruh riwayat pengeluaran dalam format file CSV.
 
 ---
 
-## Cara Menjalankan Proyek Secara Lokal
+## Mengintip Struktur Kode
 
-Langkah-langkah berikut akan membantu Anda menjalankan proyek ini di komputer Anda:
+Secara arsitektur, saya sengaja menjaga struktur foldernya tetap ringkas dan mengikuti prinsip clean code:
 
-1. Unduh berkas proyek ini dalam format zip kemudian ekstrak ke komputer Anda. Anda juga bisa langsung melakukan klon repositori ini jika menggunakan Git.
-2. Buka folder proyek hasil ekstrak tersebut.
-3. Klik ganda berkas `index.html` untuk membukanya secara langsung di peramban web pilihan Anda.
-4. Anda sekarang sudah bisa mencoba memasukkan data transaksi pengeluaran secara langsung di browser Anda.
+* **index.html:** Ini adalah fondasi markup aplikasinya. Mulai dari navigasi atas, form input, kanvas grafik, sampai bagian footer di paling bawah semuanya ada di sini.
+* **css/style.css:** Di sini tempat berkumpulnya variabel warna tema (untuk mode terang dan gelap), pengaturan tata letak grid responsif, hingga transisi halus pada tombol.
+* **js/app.js:** Otak dari aplikasi ini. File ini menangani validasi input, perhitungan sisa anggaran, filter pencarian transaksi, sinkronisasi ke penyimpanan lokal, serta pembaruan grafik Chart.js secara dinamis.
 
-Semua data yang Anda masukkan akan tersimpan secara lokal di dalam peramban web menggunakan fitur Local Storage sehingga data tidak akan hilang saat halaman dimuat ulang.
+Mengenai kepatuhan arsitektur, saya mematuhi aturan TC-1 dan TC-2 dengan ketat. Struktur file dibatasi hanya menggunakan satu file CSS di folder `css/` dan satu file JavaScript di folder `js/`, benar-benar murni tanpa framework eksternal.
+
+---
+
+## Menjalankan Proyek di Perangkat Lokal
+
+Kalau tertarik mencobanya sendiri, langkah-langkah di bawah ini bisa diikuti untuk menjalankan aplikasi di komputer:
+
+1. Unduh file zip proyek ini lalu ekstrak foldernya. Alternatif lain, klon repositori ini secara langsung menggunakan Git.
+2. Buka folder hasil ekstraksi atau klon tersebut.
+3. Cari file `index.html`, lalu klik dua kali untuk membukanya langsung di browser favorit yang biasa digunakan sehari-hari.
+4. Aplikasi sudah siap digunakan untuk mencatat pengeluaran secara langsung.
+
+Perlu dicatat bahwa data yang dimasukkan akan disimpan secara lokal di dalam memori peramban menggunakan fitur Local Storage. Jadi, catatan tidak akan hilang meskipun halaman di-refresh.
